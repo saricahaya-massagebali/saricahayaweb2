@@ -142,7 +142,77 @@ header .nav-cta, header .header-cta, header a[href*="wa.me"] { display:none !imp
  </div>
 </section>
 
-<section class="brochure-section" id="brochure"><div class="container brochure-layout">
+
+<style>
+/* Text price list aligned with the Sari Cahaya brochure */
+.price-list{padding:0 0 48px}
+.price-columns{display:grid;grid-template-columns:1.25fr .85fr;gap:18px;align-items:start}
+.price-panel{border:1px solid #d7ad5d99;border-radius:17px 17px 6px 17px;background:linear-gradient(135deg,#351840,#180a23);padding:23px 24px;box-shadow:0 12px 30px #0003}
+.price-panel h3,.package-heading{font:600 25px "Cormorant Garamond",serif;color:var(--gold2);text-align:center;margin:0 0 17px;padding-bottom:12px;border-bottom:1px solid #e8bd6955}
+.price-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:baseline;padding:7px 0;border-bottom:1px dashed #e8bd6940;font-size:12px;line-height:1.4}
+.price-row:last-child{border-bottom:0}.price-row .duration{color:#d9cbdc;white-space:nowrap}.price-row .amount{color:var(--gold2);font-weight:700;white-space:nowrap}
+.price-subtitle{font:600 15px "Cormorant Garamond",serif;color:var(--gold);margin:15px 0 4px}
+.package-price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:23px}
+.package-price-card{border:1px solid #d7ad5d99;border-radius:14px;background:linear-gradient(135deg,#351840,#180a23);padding:18px 16px;text-align:center}
+.package-price-card h4{font:600 21px "Cormorant Garamond",serif;color:var(--gold2);margin:0 0 9px}.package-price-card p{font-size:11px;line-height:1.65;color:#eee4ef;min-height:58px;margin:0 0 10px}.package-price-card strong{display:block;color:var(--gold2);font-size:14px}
+.addon-price{text-align:center;color:var(--gold2);font-size:13px;font-weight:700;margin:18px 0 0}
+.brochure-after-prices{margin-top:55px}
+@media(max-width:760px){.price-columns{grid-template-columns:1fr}.package-price-grid{grid-template-columns:1fr}.package-price-card p{min-height:0}.price-panel{padding:19px 16px}.price-row{font-size:11px;gap:7px}.brochure-after-prices{margin-top:42px}}
+</style>
+
+<section class="brochure-section" id="brochure">
+ <div class="container">
+  <div class="section-head"><div class="kicker">Complete treatment details</div><h2>Massage, Treatment &amp; Waxing Prices</h2><p>Our written price list — matching the Sari Cahaya brochure below.</p></div>
+  <div class="price-list">
+   <div class="price-columns">
+    <div class="price-panel">
+     <h3>MASSAGE &amp; TREATMENT</h3>
+     <div class="price-row"><span>Balinese Massage</span><span class="duration">60 mins</span><span class="amount">300 K</span></div>
+     <div class="price-row"><span>Balinese Massage</span><span class="duration">90 mins</span><span class="amount">400 K</span></div>
+     <div class="price-row"><span>Deep Tissue Massage</span><span class="duration">60 mins</span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Shiatsu and Thai</span><span class="duration">60 mins</span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Lymphatic Drainage Massage</span><span class="duration">60 mins</span><span class="amount">400 K</span></div>
+     <div class="price-row"><span>Lymphatic Modero Massage</span><span class="duration">60 mins</span><span class="amount">450 K</span></div>
+     <div class="price-row"><span>Hot Stone Massage</span><span class="duration">90 mins</span><span class="amount">470 K</span></div>
+     <div class="price-row"><span>Back Massage</span><span class="duration">60 mins</span><span class="amount">300 K</span></div>
+     <div class="price-row"><span>Cellulite Massage</span><span class="duration">60 mins</span><span class="amount">400 K</span></div>
+     <div class="price-row"><span>Foot Massage</span><span class="duration">60 mins</span><span class="amount">250 K</span></div>
+     <div class="price-row"><span>Face, Head, Neck &amp; Shoulder</span><span class="duration">60 mins</span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Facial</span><span class="duration">60 mins</span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Aloe Treatment</span><span class="duration">60 mins</span><span class="amount">300 K</span></div>
+     <div class="price-row"><span>Scrub</span><span class="duration">60 mins</span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Manicure / Pedicure</span><span class="duration">&nbsp;</span><span class="amount">240 K</span></div>
+    </div>
+    <div class="price-panel">
+     <h3>WAXING</h3>
+     <div class="price-row"><span>Half Leg</span><span class="duration"></span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Full Leg</span><span class="duration"></span><span class="amount">500 K</span></div>
+     <div class="price-row"><span>Half Arm</span><span class="duration"></span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Full Arm</span><span class="duration"></span><span class="amount">450 K</span></div>
+     <div class="price-row"><span>Under Arm</span><span class="duration"></span><span class="amount">250 K</span></div>
+     <div class="price-row"><span>Back</span><span class="duration"></span><span class="amount">400 K</span></div>
+     <div class="price-row"><span>Chest</span><span class="duration"></span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Stomach</span><span class="duration"></span><span class="amount">350 K</span></div>
+     <div class="price-row"><span>Bikini</span><span class="duration"></span><span class="amount">250 K</span></div>
+     <div class="price-row"><span>Brazilian</span><span class="duration"></span><span class="amount">500 K</span></div>
+     <div class="price-row"><span>Eyebrow</span><span class="duration"></span><span class="amount">250 K</span></div>
+     <div class="price-row"><span>Lip</span><span class="duration"></span><span class="amount">150 K</span></div>
+    </div>
+   </div>
+   <h3 class="package-heading" style="margin-top:27px">SPA PACKAGES</h3>
+   <div class="package-price-grid">
+    <article class="package-price-card"><h4>PAKET 1</h4><p>Full Body Massage, Body Scrub, Shower</p><strong>90 mins &nbsp; | &nbsp; 500 K</strong></article>
+    <article class="package-price-card"><h4>PAKET 2</h4><p>Hot Stone Massage, Lulur Body Scrub, Milk Body Mask, Face &amp; Head Massage, Shower</p><strong>2 hours &nbsp; | &nbsp; 720 K</strong></article>
+    <article class="package-price-card"><h4>PAKET 3</h4><p>Lymphatic Massage, Body Scrub, Shower, Facial</p><strong>2.5 hours &nbsp; | &nbsp; 780 K</strong></article>
+   </div>
+   <p class="addon-price">✦ Add on extra 15 mins: 50 K</p>
+  </div>
+  <div class="brochure-after-prices"><div class="brochure-layout">
+   <div class="brochure-copy"><div class="kicker">Explore our treatments</div><h2>Our Spa Menu<br>&amp; Packages</h2><p>See the complete Sari Cahaya brochure for a visual overview of our treatments and packages.</p><a class="button primary" href="https://wa.me/6285740028149" target="_blank" rel="noopener">ASK &amp; BOOK ON WHATSAPP ↗</a></div>
+   <div class="poster-wrap"><img class="poster" src="sari-cahaya-brochure.webp" alt="Sari Cahaya spa brochure with massage, treatment, waxing and spa package prices"></div>
+  </div></div>
+ </div>
+</section>
  <div class="brochure-copy"><div class="kicker">Explore our treatments</div><h2>Our Spa Menu<br>&amp; Packages</h2><p>Discover our massage and treatment selection, waxing services, and spa packages. Browse the complete brochure for treatment details and prices.</p><a class="button primary" href="https://wa.me/6285740028149" target="_blank" rel="noopener">ASK &amp; BOOK ON WHATSAPP ↗</a></div>
  <div class="poster-wrap"><img class="poster" src="sari-cahaya-brochure.webp" alt="Sari Cahaya spa brochure with massage, treatment, waxing and spa package prices"></div>
 </div></section>
